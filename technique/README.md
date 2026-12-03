@@ -29,7 +29,7 @@ bouton: https://app.diagrams.net/#G1__Fr1VvlTyTD1Ivz1e5zHdvoyaP2H1ob#%7B%22pageI
 Plans d'implantation 2D et 3D
 -->
 
-### Animation
+### 3d
 
 | Image 1 | Image 2 | Image 3 |
 |:---:|:---:|:---:|
