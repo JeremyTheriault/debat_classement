@@ -15,6 +15,7 @@ Unity, PureData, QLC+, Vscode, CPP, C#
 <img src="../prog/img/resultat.png" alt="Les résultats du vote" width="600">
 <img src="../prog/img/manche_suivante.png" alt="Prochain Vote" width="600">
 <img src="../prog/img/partie.png" alt="Suite de la partie" width="600">
+<img src="../prog/img/fin.png" alt="Fin de partie" width="600">
 
 ### Choix des outils pour la simulation
 
