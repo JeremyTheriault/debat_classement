@@ -34,13 +34,12 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 ### Tableau des automatisations
 | Déclenchement | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- |
-| Aucun joueur n'est présent (écran d'attente) | Le menu du jeu est projeté, seul le bouton vert est allumé | Musique entraînante en boucle | Le jeu attend qu'un joueur appuie sur le bouton vert |
-| Bouton de lancement | Change de scène vers le choix des catégories | Bruit de lancement | Lance la partie ; les amis peuvent rejoindre le joueur |
+| Mise en marche de l'installation / écran d'attente | Le menu du jeu est projeté, seul le bouton vert est allumé | Musique entraînante en boucle | Le jeu attend qu'un joueur appuie sur le bouton vert |
 
 ### Tableau des actions
 | Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- | -- |
-| Appuyer | Sur le bouton vert, avant le début de la partie | Transition vers la scène 2 | Bruit de lancement | Démarre la partie |
+| Appuyer sur le bouton vert | Avant le début de la partie | Changement de scène vers le choix des catégories | Bruit de lancement | Lance la partie ; les amis peuvent rejoindre le joueur |
 
 
 ## Scène 2 : Gameplay
@@ -58,14 +57,14 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 #### Tableau des automatisations
 | Déclenchement | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- |
-| Catégorie confirmée | Transition vers l'écran de vote avec la première image | Bruit de confirmation | Lance la première manche de vote |
+| Début de la scène 2 (après le lancement) | Les catégories s'affichent, la première est sélectionnée ; les boutons de navigation s'allument | Musique entraînante | Les joueurs peuvent naviguer dans les catégories |
 
 #### Tableau des actions
 | Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- | -- |
 | Appuyer sur le bouton gauche | Pendant le choix des catégories | Défile vers la catégorie précédente | Son de défilement | Change la catégorie sélectionnée |
 | Appuyer sur le bouton droit | Pendant le choix des catégories | Défile vers la catégorie suivante | Son de défilement | Change la catégorie sélectionnée |
-| Appuyer sur le bouton central | Une catégorie est sélectionnée | La catégorie est confirmée | Bruit de confirmation | Valide le choix collectif et passe à la phase de vote |
+| Appuyer sur le bouton central | Une catégorie est sélectionnée | Transition vers l'écran de vote avec la première image | Bruit de confirmation | Valide le choix collectif et lance la première manche de vote |
 
 ### Vote sur l'image
 
@@ -83,15 +82,14 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 #### Tableau des automatisations
 | Déclenchement | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- |
-| Début de la manche | Une image apparaît et le timer démarre | Son de début de manche (À confirmer) | Les votes sont ouverts |
-| Un joueur vote | Sa stèle à l'écran passe au vert avec un crochet vert ; le bouton appuyé est le seul qui reste allumé sur sa stèle | Bruit de choix de classe | Son vote est enregistré |
-| Un joueur ne vote pas avant la fin du temps | Sa stèle à l'écran devient rouge avec une croix rouge | Son d'erreur (À confirmer) | Aucun vote n'est enregistré pour ce joueur |
-| Fin du temps et votes enregistrés | Les notes de chaque joueur sont affichées à l'écran | Son de révélation (À confirmer) | Le jeu analyse les votes |
+| Début de la manche | Une image apparaît, le timer démarre, les boutons de classe s'allument | Son de début de manche (À confirmer) | Les votes sont ouverts |
+| Fin du temps imparti | Les stèles des joueurs n'ayant pas voté deviennent rouges avec une croix rouge | Son d'erreur (À confirmer) | Aucun vote n'est enregistré pour ces joueurs ; les votes sont fermés |
+| Tous les votes enregistrés et temps écoulé | Les notes de chaque joueur sont affichées à l'écran | Son de révélation (À confirmer) | Le jeu analyse les votes |
 
 #### Tableau des actions
 | Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- | -- |
-| Appuyer sur un bouton de classe (<span class="rouge">S</span>,<span class="orange">A</span>,<span class="jaune">B</span>,<span class="vert">C</span>,<span class="bleu">D</span>) | Pendant le temps de vote | Le bouton appuyé reste seul allumé ; la stèle du joueur passe au vert à l'écran | Bruit de choix de classe | Enregistre le vote du joueur |
+| Appuyer sur un bouton de classe (<span class="rouge">S</span>,<span class="orange">A</span>,<span class="jaune">B</span>,<span class="vert">C</span>,<span class="bleu">D</span>) | Pendant le temps de vote | Le bouton appuyé reste seul allumé ; la stèle du joueur passe au vert avec un crochet vert à l'écran | Bruit de choix de classe | Enregistre le vote du joueur |
 
 ### Validation du classement
 
@@ -108,8 +106,8 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | -- | -- | -- | -- |
 | Une majorité de joueurs donne la même réponse | L'image est intégrée à la tier list, dans la ligne de la couleur choisie | Son de validation (À confirmer) | Passage à l'image suivante |
 | Tous les joueurs donnent une réponse différente | L'image est supprimée et une vie est retirée (3 au total) | Son d'échec (À confirmer) | Passage à l'image suivante |
-| Égalité des votes | L'écran devient plus rouge, les animations s'accélèrent, un chronomètre de 15 secondes apparaît | La musique devient plus stressante | Les joueurs peuvent changer leur vote pour trouver un accord |
-| Accord trouvé pendant les 15 secondes | L'image est intégrée à la tier list ; retour à l'ambiance normale | Son de validation (À confirmer) | Passage à l'image suivante |
+| Égalité des votes | L'écran devient plus rouge, les animations s'accélèrent, un chronomètre de 15 secondes apparaît | La musique devient plus stressante | Les votes sont rouverts pour que les joueurs trouvent un accord |
+| Les votes concordent pendant les 15 secondes | L'image est intégrée à la tier list ; retour à l'ambiance normale | Son de validation (À confirmer) | Passage à l'image suivante |
 | Fin des 15 secondes sans accord | L'image est supprimée et une vie est retirée | Son d'échec (À confirmer) | Passage à l'image suivante |
 | Les 3 vies sont épuisées | Transition vers la scène finale | Son de fin de partie (À confirmer) | La tier list est enregistrée définitivement |
 
@@ -133,9 +131,8 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | Déclenchement | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- |
 | Début de la scène finale | La tier list finale est affichée, le bouton vert s'allume | Musique entraînante | La tier list est enregistrée |
-| Bouton de nouvelle partie | Retour au menu (À confirmer : ou directement au choix des catégories) | Bruit de lancement | Réinitialise les vies et la tier list |
 
 ### Tableau des actions
 | Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- | -- |
-| Appuyer | Sur le bouton vert, à la fin de la partie | Transition vers une nouvelle partie | Bruit de lancement | Relance une partie |
+| Appuyer sur le bouton vert | À la fin de la partie | Retour au menu (À confirmer : ou directement au choix des catégories) | Bruit de lancement | Réinitialise les vies et la tier list, relance une partie |
