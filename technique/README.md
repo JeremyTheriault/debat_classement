@@ -29,6 +29,12 @@ bouton: https://app.diagrams.net/#G1__Fr1VvlTyTD1Ivz1e5zHdvoyaP2H1ob#%7B%22pageI
 Plans d'implantation 2D et 3D
 -->
 
+### 2d
+
+| Image 1 | Image 2 |
+|:---:|:---:|
+| ![Image 1](../medias/vu_haut.png) | ![Image 2](../medias/vu_joueur.png) |
+
 ### 3d
 
 | Image 1 | Image 2 | Image 3 |
