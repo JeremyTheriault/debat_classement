@@ -31,10 +31,8 @@ Plans d'implantation 2D et 3D
 
 ### Animation
 
-| Image 1 | Image 2 |
-|:---:|:---:|
-| ![Image 1](./assets/seul_01.png) | ![Image 2](./assets/seul_02.png) |
-| Image 3 | Image 4 |
-| ![Image 3](./assets/seul_03.png) | ![Image 4](./assets/seul_04.png) |
+| Image 1 | Image 2 | Image 3 |
+|:---:|:---:|:---:|
+| ![Image 1](../medias/img1.png) | ![Image 2](../medias/img2.png) | ![Image 3](../medias/img3.png) |
 
 ## Budget
