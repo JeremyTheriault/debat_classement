@@ -29,4 +29,12 @@ bouton: https://app.diagrams.net/#G1__Fr1VvlTyTD1Ivz1e5zHdvoyaP2H1ob#%7B%22pageI
 Plans d'implantation 2D et 3D
 -->
 
+### Animation
+
+| Image 1 | Image 2 |
+|:---:|:---:|
+| ![Image 1](./assets/seul_01.png) | ![Image 2](./assets/seul_02.png) |
+| Image 3 | Image 4 |
+| ![Image 3](./assets/seul_03.png) | ![Image 4](./assets/seul_04.png) |
+
 ## Budget
