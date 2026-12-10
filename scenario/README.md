@@ -35,12 +35,17 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | Déclenchement | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- |
 | Mise en marche de l'installation / écran d'attente | Le menu du jeu est projeté, seul le bouton vert est allumé | Musique entraînante en boucle | Le jeu attend qu'un joueur appuie sur le bouton vert |
+<br>
+
+![](../esthetique/img/main.png)
 
 ### Tableau des actions
 | Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- | -- |
 | Appuyer sur le bouton vert | Avant le début de la partie | Changement de scène vers le choix des catégories | Bruit de lancement | Lance la partie ; les amis peuvent rejoindre le joueur |
+<br>
 
+![](../esthetique/img/jouer_pret.png)
 
 ## Scène 2 : Gameplay
 
@@ -65,6 +70,13 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | Appuyer sur le bouton gauche | Pendant le choix des catégories | Défile vers la catégorie précédente | Son de défilement | Change la catégorie sélectionnée |
 | Appuyer sur le bouton droit | Pendant le choix des catégories | Défile vers la catégorie suivante | Son de défilement | Change la catégorie sélectionnée |
 | Appuyer sur le bouton central | Une catégorie est sélectionnée | Transition vers l'écran de vote avec la première image | Bruit de confirmation | Valide le choix collectif et lance la première manche de vote |
+<br>
+
+![](../esthetique/img/choix.png)
+<br>
+![](../esthetique/img/debat-des-classements_03.png)
+
+
 
 ### Vote sur l'image
 
@@ -79,6 +91,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 - Une musique entraînante
 - Le son de choix de classe lorsque le vote est enregistré
 
+
 #### Tableau des automatisations
 | Déclenchement | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- |
@@ -90,6 +103,9 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- | -- |
 | Appuyer sur un bouton de classe (<span class="rouge">S</span>,<span class="orange">A</span>,<span class="jaune">B</span>,<span class="vert">C</span>,<span class="bleu">D</span>) | Pendant le temps de vote | Le bouton appuyé reste seul allumé ; la stèle du joueur passe au vert avec un crochet vert à l'écran | Bruit de choix de classe | Enregistre le vote du joueur |
+<br>
+
+![Écran d'attente principale](../esthetique/img/debat-des-classements_02.png)
 
 ### Validation du classement
 
