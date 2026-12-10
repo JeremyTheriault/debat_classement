@@ -31,7 +31,7 @@ Plans d'implantation 2D et 3D
 
 ### 2d
 
-| Image 1 | Image 2 |
+| Vu de haut | Vu de devant |
 |:---:|:---:|
 | ![Image 1](../medias/vu_haut.png) | ![Image 2](../medias/vu_joueur.png) |
 
@@ -40,5 +40,11 @@ Plans d'implantation 2D et 3D
 | Image 1 | Image 2 | Image 3 |
 |:---:|:---:|:---:|
 | ![Image 1](../medias/img1.png) | ![Image 2](../medias/img2.png) | ![Image 3](../medias/img3.png) |
+
+### synoptique
+
+![Image 1](../medias/synoptique.png)
+
+![Image 1](../medias/synoptique2.png)
 
 ## Budget
