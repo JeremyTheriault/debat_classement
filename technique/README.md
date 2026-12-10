@@ -8,7 +8,6 @@
 | Électronique | Gros boutons d'arcade | 20 | 6,28 $ | 31,40 $ | 125,60 $ | [Fabulous Arcade](https://fabulous-arcade.com/fr/boutons-de-jeu/122-tres-gros-bouton-lumineux-bombe-transparent.html) |
 | Électronique | Projecteur d'école | 1 | gratuit | gratuit | gratuit | |
 | Électronique | Arduino | 4 | gratuit | gratuit | gratuit | |
-| Éclairage | Gros fils de LED | 4 | gratuit | gratuit | gratuit | |
 | Électricité | Rallonges | 5 | gratuit | gratuit | gratuit | |
 | Électricité | Haut-parleur | 2 | gratuit | gratuit | gratuit | |
 | Électricité | baton lumineux | 4 | gratuit | gratuit | gratuit | |
