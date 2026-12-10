@@ -68,7 +68,7 @@ Voici tous les sons de l'expérience, regroupés par scène. Clique sur lecture 
 
 | Son | Quand il joue | Écoute |
 | -- | -- | -- |
-| Validation | L'image est ajoutée à la tier list | [Validation](audio/Stone_hit6.ogg) |
+| Validation | L'image est ajoutée à la tier list | [Validation](audio/Stone_hit6.mp3) |
 | Échec | L'image est supprimée et le groupe perd une vie | [Échec](audio/uh_0h.mp3) |
 | Horloge stressante | Pendant le chronomètre de 15 secondes (égalité) | [Horloge stressante](audio/clock.mp3) |
 | Fin de partie | Les 3 vies sont épuisées | [Fin de partie](audio/fin_partie.mp3) |
