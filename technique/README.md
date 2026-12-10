@@ -21,13 +21,11 @@
 
 ## Synoptique
 
-bouton: https://app.diagrams.net/#G1__Fr1VvlTyTD1Ivz1e5zHdvoyaP2H1ob#%7B%22pageId%22%3A%22hJNjC-ZOR3jBmeUwU8G6%22%7D
+![Image 1](../medias/synoptique.png)
+
+![Image 1](../medias/synoptique2.png)
 
 ## Plans
-
-<!--
-Plans d'implantation 2D et 3D
--->
 
 ### 2d
 
@@ -41,9 +39,4 @@ Plans d'implantation 2D et 3D
 |:---:|:---:|:---:|
 | ![Image 1](../medias/img1.png) | ![Image 2](../medias/img2.png) | ![Image 3](../medias/img3.png) |
 
-### synoptique
-
-![Image 1](../medias/synoptique.png)
-
-![Image 1](../medias/synoptique2.png)
 
