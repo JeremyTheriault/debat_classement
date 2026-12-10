@@ -31,6 +31,10 @@
 ![Interface titre du classement](img/debat-des-classements_03.png)
 <br>
 ![Interface des joueurs prêts ou pas prêts](img/jouer_pret.png)
+<br>
+![Sélection du thème de la partie](img/choix.png)
+<br>
+![Écran d'attente principale](img/main.png)
 
 <br>
 
