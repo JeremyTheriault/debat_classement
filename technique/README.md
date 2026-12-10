@@ -47,4 +47,3 @@ Plans d'implantation 2D et 3D
 
 ![Image 1](../medias/synoptique2.png)
 
-## Budget
