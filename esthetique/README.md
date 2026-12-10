@@ -1,10 +1,22 @@
 # Esthétique
 <br>
 
-## Esthétique du projet et palette de couleurs
-<img src="/esthetique/img/debat-des-classements_01.png" alt="Esthétique du projet" width="600">
+## Normes esthétiques
+
+<img src="/esthetique/img/palette_de_couleur.png" alt="Palette de couleurs" width="600">
 <br>
-<img src="/esthetique/img/debat-des-classements_palette.png" alt="Palette de couleurs" width="600">
+<img src="/esthetique/img/couleur_de_marque.png" alt="Couleur de marque" width="600">
+<br>
+
+<img src="/esthetique/img/semantique_indicateur.png" alt="Couleurs sémantiques et indicateurs" width="600">
+<br>
+
+<img src="/esthetique/img/typo_jeu.png" alt="Typographie principale du jeu : Bangers" width="600">
+<br>
+<img src="/esthetique/img/typo_document.png" alt="Typographie du document : Inter" width="600">
+<br>
+<img src="/esthetique/img/hierarchie_visuelle.png" alt="Hiérarchie visuelle de l'écran de lobby" width="600">
+<br>
 
 ## Interface utilisateur
 <img src="/esthetique/img/debat-des-classements_02.png" alt="Interface lors du classement" width="600">
